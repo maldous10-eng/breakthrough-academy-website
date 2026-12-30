@@ -454,6 +454,28 @@ h3 {
   font-weight: 600;
 }
 
+.hero-photo {
+  margin: 0;
+}
+
+.hero-photo img,
+.portrait picture,
+.portrait img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero-photo img {
+  border-radius: 28px;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.28);
+}
+
+.plan-band {
+  background: var(--soft);
+  padding: 28px 0 8px;
+}
+
 .hero-card {
   background: var(--white);
   color: var(--navy);
@@ -745,8 +767,7 @@ h3 {
 }
 
 .portrait img {
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
+  border-radius: 28px;
 }
 
 .zahima-card {
@@ -997,8 +1018,12 @@ h3 {
   .matt-grid,
   .insight-grid,
   .footer-grid {
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: 1.05fr 0.95fr;
     align-items: center;
+  }
+
+  .hero-steps {
+    grid-template-columns: repeat(3, 1fr);
   }
 
   .matt-grid .portrait {

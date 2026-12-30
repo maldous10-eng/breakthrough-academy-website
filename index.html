@@ -10,14 +10,15 @@
     />
     <meta name="theme-color" content="#0B1524" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="/" />
+    <link rel="canonical" href="https://breakthrough-academy.co.uk/" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/logo/logo-mark-on-navy.png" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="en_GB" />
     <meta property="og:site_name" content="Breakthrough Academy" />
+    <meta property="og:url" content="https://breakthrough-academy.co.uk/" />
     <meta property="og:title" content="Breakthrough Academy" />
-    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image" content="https://breakthrough-academy.co.uk/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -34,12 +35,14 @@
     <link rel="preload" href="/fonts/Anton-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Poppins-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/Poppins-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/avif" href="/images/matt-pointing-800.avif" imagesrcset="/images/matt-pointing-480.avif 480w, /images/matt-pointing-800.avif 800w, /images/matt-pointing-1120.avif 1120w" imagesizes="(min-width: 760px) 42vw, 92vw" />
     <link rel="stylesheet" href="/src/styles.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "EducationalOrganization",
         "name": "Breakthrough Academy",
+        "url": "https://breakthrough-academy.co.uk/",
         "alternateName": ["Breakthrough Tutors", "Mr A The Maths Tutor"],
         "description": "Online small-group GCSE Maths tutoring for Year 10 and Year 11 students, including The Grade 4 Turnaround.",
         "email": "info@breakthroughtutors.co.uk",
@@ -113,9 +116,22 @@
             <p class="hero-note">Free Zoom call for parents. A clear conversation, with no pressure.</p>
             <p class="urgency">Less than 6 months until their GCSE Maths exam.</p>
           </div>
-          <aside class="hero-card" aria-label="The 12-week plan">
+          <figure class="hero-photo">
+            <picture>
+              <source type="image/avif" srcset="/images/matt-pointing-480.avif 480w, /images/matt-pointing-800.avif 800w, /images/matt-pointing-1120.avif 1120w" sizes="(min-width: 760px) 42vw, 92vw" />
+              <source type="image/webp" srcset="/images/matt-pointing-480.webp 480w, /images/matt-pointing-800.webp 800w, /images/matt-pointing-1120.webp 1120w" sizes="(min-width: 760px) 42vw, 92vw" />
+              <img src="/images/matt-pointing-800.jpg" srcset="/images/matt-pointing-480.jpg 480w, /images/matt-pointing-800.jpg 800w, /images/matt-pointing-1120.jpg 1120w" sizes="(min-width: 760px) 42vw, 92vw" width="800" height="1067" alt="Matt Aldous pointing toward the headline and booking button" fetchpriority="high" />
+            </picture>
+          </figure>
+        </div>
+        <div class="stripe" aria-hidden="true"></div>
+      </section>
+
+      <section class="plan-band" aria-labelledby="plan-title">
+        <div class="wrap">
+          <div class="hero-card">
             <p class="hero-card-kicker">The Grade 4 Turnaround</p>
-            <h2>A plan you can trust</h2>
+            <h2 id="plan-title">A plan you can trust</h2>
             <ol class="hero-steps">
               <li>
                 <span>01</span>
@@ -140,9 +156,8 @@
               </li>
             </ol>
             <p class="hero-card-foot">Aiming for a grade 4 or 5. Small groups. Online.</p>
-          </aside>
+          </div>
         </div>
-        <div class="stripe" aria-hidden="true"></div>
       </section>
 
       <section class="trust" aria-label="Why parents trust Breakthrough Academy">
@@ -495,7 +510,11 @@
             </div>
           </div>
           <figure class="portrait">
-            <img src="/images/matt.svg" width="640" height="800" alt="Placeholder portrait of Matt Aldous. Replace public/images/matt.svg with a real photo." />
+            <picture>
+              <source type="image/avif" srcset="/images/matt-with-dog-480.avif 480w, /images/matt-with-dog-800.avif 800w, /images/matt-with-dog-1100.avif 1100w" sizes="(min-width: 760px) 38vw, 92vw" />
+              <source type="image/webp" srcset="/images/matt-with-dog-480.webp 480w, /images/matt-with-dog-800.webp 800w, /images/matt-with-dog-1100.webp 1100w" sizes="(min-width: 760px) 38vw, 92vw" />
+              <img src="/images/matt-with-dog-800.jpg" srcset="/images/matt-with-dog-480.jpg 480w, /images/matt-with-dog-800.jpg 800w, /images/matt-with-dog-1100.jpg 1100w" sizes="(min-width: 760px) 38vw, 92vw" width="800" height="1067" alt="Matt Aldous smiling with his cockapoo" loading="lazy" />
+            </picture>
           </figure>
         </div>
       </section>

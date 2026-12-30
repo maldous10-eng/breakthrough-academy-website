@@ -1,9 +1,11 @@
-Swap these placeholders for real photos.
+Photos
 
-Keep the same filenames if you can, or update the matching src in index.html.
+Real photos:
+- matt-pointing-* : hero photo of Matt pointing toward the headline
+- matt-with-dog-* : Meet Matt photo of Matt with his cockapoo
 
-- matt.svg     → photo of Matt Aldous
+Placeholders still to swap:
 - zahima.svg and zahima-thumb.svg → photo of tutor Zahima
-- family.svg   → a warm family photo (parent and teen, or a household moment)
+- family.svg → a warm family photo
 
-Use well-lit, natural photos. Portrait crops suit Matt and Zahima. A landscape crop suits the family image.
+Use well-lit, natural photos. Keep the responsive AVIF, WebP and JPEG sizes if you replace a real photo.

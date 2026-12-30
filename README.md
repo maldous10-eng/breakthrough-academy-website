@@ -2,6 +2,8 @@
 
 Marketing site for Breakthrough Academy (also trading as Breakthrough Tutors). Online small-group GCSE Maths for Year 10 and Year 11, plus resits for Year 12 and Year 13.
 
+Live domain: https://breakthrough-academy.co.uk
+
 ## Run locally
 
 ```bash
@@ -16,15 +18,19 @@ npm run build
 npm run preview
 ```
 
-## Swap photos
+## Render static site
 
-Placeholders live in `public/images/`:
+- Node version: 22
+- Build command: `npm ci && npm run build`
+- Publish directory: `dist`
 
-- `matt.svg` — Matt Aldous
-- `zahima.svg` — tutor Zahima
-- `family.svg` — family photo
+The production build is a plain static folder. `render.yaml` records the same settings.
 
-Replace those files, or drop in new images and update the matching `src` values in `index.html`.
+## Photos
+
+- Hero: Matt pointing, `public/images/matt-pointing-*`
+- Meet Matt: Matt with his cockapoo, `public/images/matt-with-dog-*`
+- Placeholders still in use: `zahima.svg`, `zahima-thumb.svg`, `family.svg`
 
 ## Brand
 

@@ -2,6 +2,9 @@
   "name": "breakthrough-academy",
   "private": true,
   "version": "1.0.0",
+  "engines": {
+    "node": "22.x"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 4173",

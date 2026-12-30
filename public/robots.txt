@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://breakthrough-academy.co.uk/sitemap.xml
