@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" role="img" aria-label="Placeholder portrait for Matt Aldous">
+  <rect width="640" height="800" fill="#E9EDF2"/>
+  <rect x="28" y="28" width="584" height="744" rx="28" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="2"/>
+  <circle cx="320" cy="300" r="92" fill="#0B1524"/>
+  <path d="M168 560c18-92 78-140 152-140s134 48 152 140" fill="#0B1524"/>
+  <rect x="214" y="612" width="212" height="10" rx="5" fill="#C9DB1A"/>
+  <text x="320" y="668" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="28" font-weight="600" fill="#0B1524">Matt Aldous</text>
+  <text x="320" y="706" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="18" fill="#3E4C5E">Photo placeholder</text>
+</svg>

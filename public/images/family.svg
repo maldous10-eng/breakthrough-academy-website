@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 720" role="img" aria-label="Placeholder photo of a family at home">
+  <rect width="960" height="720" fill="#E9EDF2"/>
+  <rect x="24" y="24" width="912" height="672" rx="28" fill="#FFFFFF" stroke="#D5DCE6" stroke-width="2"/>
+  <circle cx="340" cy="280" r="70" fill="#0B1524"/>
+  <circle cx="500" cy="300" r="58" fill="#1C998E"/>
+  <circle cx="640" cy="286" r="64" fill="#0B1524"/>
+  <path d="M230 520c16-78 62-118 110-118s94 40 110 118" fill="#0B1524"/>
+  <path d="M410 530c14-64 50-96 90-96s76 32 90 96" fill="#1C998E"/>
+  <path d="M540 524c16-72 58-108 100-108s84 36 100 108" fill="#0B1524"/>
+  <rect x="300" y="580" width="360" height="10" rx="5" fill="#C9DB1A"/>
+  <text x="480" y="628" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="600" fill="#0B1524">Family photo placeholder</text>
+</svg>
