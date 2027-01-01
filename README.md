@@ -26,6 +26,8 @@ npm run preview
 
 The production build is a plain static folder. `render.yaml` records the same settings.
 
+The public domain also has to keep serving CRM pages that families, tutors and Meta already use, such as `/apply`, `/privacy`, `/tutor-documents` and `/family`. Those paths are rewritten to `https://breakthrough-academy-crm.onrender.com`. The marketing homepage stays on `/`. If the Render dashboard Redirects/Rewrites tab is empty after a deploy, add the same rewrite rules there: this static site is not applied from a Blueprint unless the dashboard is synced.
+
 ## Photos
 
 - Hero: Matt pointing, `public/images/matt-pointing-*`

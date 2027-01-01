@@ -7,3 +7,88 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "22.14.0"
+    routes:
+      # Keep the marketing homepage on /. Send CRM public paths to the CRM.
+      # Existing marketing files, including this site's own /assets hashes,
+      # still win over a rewrite.
+      - type: rewrite
+        source: /apply
+        destination: https://breakthrough-academy-crm.onrender.com/apply
+      - type: rewrite
+        source: /apply/*
+        destination: https://breakthrough-academy-crm.onrender.com/apply/*
+      - type: rewrite
+        source: /privacy
+        destination: https://breakthrough-academy-crm.onrender.com/privacy
+      - type: rewrite
+        source: /privacy/
+        destination: https://breakthrough-academy-crm.onrender.com/privacy
+      - type: rewrite
+        source: /privacy-policy
+        destination: https://breakthrough-academy-crm.onrender.com/privacy-policy
+      - type: rewrite
+        source: /privacy-policy/
+        destination: https://breakthrough-academy-crm.onrender.com/privacy-policy
+      - type: rewrite
+        source: /data-deletion
+        destination: https://breakthrough-academy-crm.onrender.com/data-deletion
+      - type: rewrite
+        source: /data-deletion/
+        destination: https://breakthrough-academy-crm.onrender.com/data-deletion
+      - type: rewrite
+        source: /tutor-documents
+        destination: https://breakthrough-academy-crm.onrender.com/tutor-documents
+      - type: rewrite
+        source: /tutor-documents/*
+        destination: https://breakthrough-academy-crm.onrender.com/tutor-documents/*
+      - type: rewrite
+        source: /family
+        destination: https://breakthrough-academy-crm.onrender.com/family
+      - type: rewrite
+        source: /family/*
+        destination: https://breakthrough-academy-crm.onrender.com/family/*
+      - type: rewrite
+        source: /enrol/*
+        destination: https://breakthrough-academy-crm.onrender.com/enrol/*
+      - type: rewrite
+        source: /sign/*
+        destination: https://breakthrough-academy-crm.onrender.com/sign/*
+      - type: rewrite
+        source: /login
+        destination: https://breakthrough-academy-crm.onrender.com/login
+      - type: rewrite
+        source: /set-password/*
+        destination: https://breakthrough-academy-crm.onrender.com/set-password/*
+      - type: rewrite
+        source: /tutor-portal
+        destination: https://breakthrough-academy-crm.onrender.com/tutor-portal
+      - type: rewrite
+        source: /tutor-portal/*
+        destination: https://breakthrough-academy-crm.onrender.com/tutor-portal/*
+      - type: rewrite
+        source: /api/*
+        destination: https://breakthrough-academy-crm.onrender.com/api/*
+      - type: rewrite
+        source: /assets/*
+        destination: https://breakthrough-academy-crm.onrender.com/assets/*
+      - type: rewrite
+        source: /favicon.png
+        destination: https://breakthrough-academy-crm.onrender.com/favicon.png
+      - type: rewrite
+        source: /favicon-16.png
+        destination: https://breakthrough-academy-crm.onrender.com/favicon-16.png
+      - type: rewrite
+        source: /favicon-32.png
+        destination: https://breakthrough-academy-crm.onrender.com/favicon-32.png
+      - type: rewrite
+        source: /apple-touch-icon.png
+        destination: https://breakthrough-academy-crm.onrender.com/apple-touch-icon.png
+      - type: rewrite
+        source: /manifest.webmanifest
+        destination: https://breakthrough-academy-crm.onrender.com/manifest.webmanifest
+      - type: rewrite
+        source: /family.webmanifest
+        destination: https://breakthrough-academy-crm.onrender.com/family.webmanifest
+      - type: rewrite
+        source: /family-sw.js
+        destination: https://breakthrough-academy-crm.onrender.com/family-sw.js
